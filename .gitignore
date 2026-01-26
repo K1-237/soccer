@@ -1,6 +1,9 @@
 # Godot 4+ specific ignores
 .godot/
+<<<<<<< HEAD
 .nomedia
+=======
+>>>>>>> 44ab8c7 (Initial commit)
 
 # Godot-specific ignores
 .import/
